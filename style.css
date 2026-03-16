@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(48, 48, 202);
+}
+
+.fundo{
+    width: 660px;
+    margin: 0 auto;
+    background-color: brown;
+}
+.flex{
+    display: flex;
+}
+.amarelo{
+    background-color: yellowgreen;  
+    padding: 80px;
+    margin: 10px ;
+}
+.alongar{
+    padding-right: 285px;
+}
+.esticar{
+    padding-bottom: 230px;
+}
+.esticarmenor{
+    padding-bottom: 230px;
+}
+.alongarmenor{
+    padding-right: 285px;
+  
+}
+.esticar4{
+    padding-bottom: 200px;
+}
